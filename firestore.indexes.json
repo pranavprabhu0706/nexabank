@@ -1,0 +1,4 @@
+{
+  "indexes": [],
+  "_Note": "No composite indexes needed. Per engineering constraints, compound queries (where + orderBy) are avoided. All filtering and sorting is done client-side in JavaScript after fetching with a single where() clause."
+}

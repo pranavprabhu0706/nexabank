@@ -1,0 +1,36 @@
+/* src/pages/customer/Transactions.module.css */
+.page { display: flex; flex-direction: column; gap: 0; }
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filterTabs {
+  display: flex;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 3px;
+  gap: 2px;
+}
+
+.filterTab {
+  padding: 7px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  transition: all var(--transition);
+}
+
+.filterTabActive {
+  background: var(--bg-card);
+  color: var(--gold);
+  box-shadow: var(--shadow-sm);
+}

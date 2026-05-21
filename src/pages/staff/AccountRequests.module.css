@@ -1,0 +1,14 @@
+/* src/pages/staff/AccountRequests.module.css */
+.detailGrid { display: flex; flex-direction: column; gap: 0; }
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+}
+.detailRow:last-child { border-bottom: none; }
+.detailRow span { color: var(--text-muted); flex-shrink: 0; }
+.detailRow strong { color: var(--text-primary); text-align: right; word-break: break-all; }

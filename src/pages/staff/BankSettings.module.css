@@ -1,0 +1,16 @@
+/* src/pages/staff/BankSettings.module.css */
+.identityCard {
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, #0d1a3a, #070c1a);
+  border: 1px solid var(--border);
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-gold);
+}
+.identityBg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 50%, rgba(200,169,110,0.1) 0%, transparent 60%);
+}
+.identityContent { position: relative; z-index: 1; }

@@ -1,0 +1,222 @@
+/* src/pages/customer/Dashboard.module.css */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ─── Balance Hero Card ─────────────────────────────────────────────────── */
+.balanceCard {
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, #0d1a3a 0%, #0a1628 50%, #0e1a35 100%);
+  border: 1px solid var(--border);
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-gold);
+}
+
+.balanceCardBg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(200, 169, 110, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 10% 80%, rgba(96, 165, 250, 0.06) 0%, transparent 50%);
+}
+
+.balanceCardContent {
+  position: relative;
+  z-index: 1;
+}
+
+.balanceTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.balanceLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+
+.balanceAmount {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.balanceActions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.balanceDetails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(200, 169, 110, 0.15);
+}
+
+@media (max-width: 768px) {
+  .balanceDetails { grid-template-columns: 1fr 1fr; }
+  .balanceTop { flex-direction: column; gap: 16px; }
+  .balanceCard { padding: 24px; }
+}
+
+.balanceDetailLabel {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.balanceDetailValue {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* ─── Quick Actions ─────────────────────────────────────────────────────── */
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .quickActions { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .quickActions { grid-template-columns: repeat(2, 1fr); }
+}
+
+.quickAction {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px 16px;
+  text-align: left;
+  transition: all var(--transition);
+  cursor: pointer;
+}
+
+.quickAction:hover {
+  border-color: var(--border);
+  background: var(--bg-card-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.quickActionIcon {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: var(--gold);
+}
+
+.quickActionLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.quickActionDesc {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ─── Transaction List ──────────────────────────────────────────────────── */
+.txList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.txItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background var(--transition);
+}
+
+.txItem:last-child { border-bottom: none; }
+.txItem:hover { background: var(--bg-card-hover); margin: 0 -16px; padding: 14px 16px; border-radius: var(--radius-md); }
+
+.txIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.txCredit {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.txDebit {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.txInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.txDesc {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.txMeta {
+  font-size: 11px;
+  color: var(--text-muted);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 3px;
+}
+
+.txAmount {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.txAmount span {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.txBalance {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  font-family: var(--font-mono);
+}

@@ -1,0 +1,6 @@
+/* src/pages/staff/Accounts.module.css */
+.detailGrid { display: flex; flex-direction: column; gap: 0; }
+.detailRow { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); font-size: 14px; }
+.detailRow:last-child { border-bottom: none; }
+.detailRow span { color: var(--text-muted); }
+.detailRow strong { color: var(--text-primary); text-align: right; }

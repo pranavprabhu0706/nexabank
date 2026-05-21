@@ -1,0 +1,19 @@
+/* src/pages/customer/Loans.module.css */
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.loanGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+
+.loanCard { transition: all var(--transition); }
+.loanCard:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--border); }
+
+.loanHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+
+.loanPurpose { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+
+.loanAmount { font-family: var(--font-display); font-size: 28px; font-weight: 700; color: var(--gold); margin-bottom: 20px; }
+
+.loanDetails { display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--border-subtle); padding-top: 16px; }
+
+.loanDetails > div { display: flex; justify-content: space-between; font-size: 13px; }
+.loanDetails span { color: var(--text-muted); }
+.loanDetails strong { color: var(--text-primary); }
